@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#000000;background:#f7f8fa;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;min-height:100vh}
+button{font:inherit}
+.page-shell{min-height:100vh;position:relative;overflow:hidden;padding:34px 20px 24px;background-color:#fefcf2;background-image:radial-gradient(#d7dce1 1px,transparent 1px);background-size:22px 22px}
+.decor{position:absolute;pointer-events:none;opacity:.9}
+.decor-one{width:190px;height:190px;left:-85px;top:-80px;border-radius:36px;background:#f2b7d1;transform:rotate(10deg)}
+.decor-two{width:240px;height:240px;right:-140px;bottom:-90px;border-radius:50%;background:#069494}
+.quiz-wrap{position:relative;z-index:1;width:min(100%,820px);margin:0 auto}
+.brand-row{display:flex;align-items:center;gap:13px;margin:0 0 25px;padding:0 8px}
+.brand-mark{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#ff8243;color:white;font-weight:800;font-size:19px;box-shadow:0 7px 18px #23c47e30}
+.eyebrow{font-size:10px;letter-spacing:2px;font-weight:800;color:#5a5d61;margin:0 0 3px}
+.brand-row h1{font-family:Arial, Helvetica,sans-serif;font-size:23px;margin:0;font-weight:800;letter-spacing:-1px}
+.brand-row h1 span{color:#ff8243}
+.top-pill{margin-left:auto;padding:9px 14px;border:1px solid #e6e9ec;border-radius:30px;background:#ffffffb8;color:#68717a;font-size:11px;font-weight:700}
+.start-card,.quiz-card,.result-card{background:#fff;border:1px solid #e9ecef;border-radius:25px;box-shadow:0 18px 55px #24334212;padding:38px 46px}
+.start-card,.result-card{text-align:center}
+.hero-icon{width:82px;height:82px;border-radius:25px;background:#e6fbf1;color:#ff8243;display:grid;place-items:center;margin:0 auto 22px;font-size:34px;font-weight:800;position:relative}
+.hero-icon span{position:absolute;font-size:22px;top:24px;left:32px;color:#fff;background:#ff8243;border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+.green-text{color:#ff8243}
+.start-card h2,.result-card h2{font-family:Manrope,sans-serif;font-size:30px;line-height:1.2;letter-spacing:-1.1px;margin:10px 0 12px}
+.intro{color:#7b838c;font-size:14px;line-height:1.7;max-width:490px;margin:0 auto}
+.stats-grid,.result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px auto 26px;max-width:500px}
+.stats-grid div,.result-stats div{background:#f7f9fa;border-radius:14px;padding:15px 8px;display:flex;flex-direction:column;gap:4px}
+.stats-grid strong,.result-stats strong{font-family:Manrope,sans-serif;font-size:23px;color:#20252b}
+.stats-grid span,.result-stats span{font-size:11px;color:#89919a;font-weight:600}
+.primary-button{border:0;border-radius:999px;background:#ff8243;color:#fff;font-weight:800;cursor:pointer;box-shadow:0 5px 0 #fa9664;transition:transform .15s,filter .15s;display:inline-flex;align-items:center;justify-content:center;gap:16px}
+.primary-button:hover:not(:disabled){filter:brightness(1.04);transform:translateY(-2px)}
+.primary-button:active:not(:disabled){transform:translateY(2px);box-shadow:0 2px 0 #febc9c}
+.primary-button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.start-button{padding:17px 30px;min-width:260px;font-size:16px}
+.primary-button span{font-size:20px;line-height:1}
+.small-note{color:#a0a7ae;font-size:11px;margin:18px 0 0}
+.quiz-card{padding:34px 42px 25px}
+.quiz-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.question-counter{font-size:11px;letter-spacing:1.4px;color:#9098a1;font-weight:700}
+.question-counter b{color:#20252b;font-size:13px}
+.question-counter i{font-style:normal;color:#b1b7bd}
+.topic-tag{font-size:10px;font-weight:800;color:#069494;background:#e8fbf1;padding:7px 12px;border-radius:30px}
+.progress-track{height:6px;border-radius:20px;background:#edf0f2;overflow:hidden;margin-bottom:27px}
+.progress-fill{height:100%;border-radius:20px;background:#069494;transition:width .3s ease}
+.question-heading{display:flex;align-items:flex-start;gap:15px;margin-bottom:23px}
+.question-number{flex:none;display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:#e8fbf1;color:#069494;font-size:12px;font-weight:800}
+.question-heading h2{font-family:Manrope,sans-serif;font-size:21px;line-height:1.42;letter-spacing:-.45px;margin:2px 0 0;font-weight:800}
+.choose-label{font-size:9px;letter-spacing:1.5px;color:#a0a7ae;font-weight:800;margin:0 0 11px 50px}
+.options-list{display:flex;flex-direction:column;gap:10px;margin-left:50px}
+.option{width:100%;min-height:53px;border:1.5px solid transparent;border-radius:13px;background:#f3f4f5;display:flex;align-items:center;text-align:left;padding:10px 14px;gap:12px;color:#30363c;cursor:pointer;transition:all .15s}
+.option:hover:not(:disabled){background:#edf9f3;border-color:#b8ebd1}
+.option.selected{background:#e9f9f1;border-color:#069494}
+.option-letter{flex:none;width:27px;height:27px;border-radius:8px;background:#fff;color:#89929a;display:grid;place-items:center;font-size:11px;font-weight:800}
+.option.selected .option-letter{background:#069494;color:white}
+.option-text{font-size:13px;line-height:1.45;font-weight:500;flex:1}
+.option-status{font-size:19px;font-weight:800;color:#147a7a}
+.option.correct{background:#e9f9f0;border-color:#319e85;color:#0d6464}
+.option.correct .option-letter{background:#069494;color:#fff}
+.option.wrong{background:#fff0f0;border-color:#f73354;color:#a83333}
+.option.wrong .option-letter{background:#9c2938;color:#fff}
+.option.wrong .option-status{color:#d64b4b}
+.feedback{margin:16px 0 0 50px;padding:13px 15px;border-radius:12px;font-size:12px;line-height:1.55}
+.feedback p{margin:4px 0 0}
+.feedback-good{background:#edfaf3;color:#069494}
+.feedback-bad{background:#fff4f2;color:#a83333}
+.card-footer{display:flex;align-items:center;justify-content:space-between;margin:24px 0 0 50px;gap:15px}
+.score-live{font-size:12px;color:#8c959d;font-weight:600}
+.score-live:first-letter{color:#069494}
+.score-live b{color:#283039;font-size:15px}
+.submit-button{padding:14px 22px;font-size:13px;min-width:190px}
+.answered-note{text-align:right;color:#b0b6bc;font-size:10px;margin:14px 0 0}
+.result-icon{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;font-size:38px;font-weight:800}
+.result-icon.passed{background:#e4f9ee;color:#069494}
+.result-icon.failed{background:#fff3e2;color:#a6282e}
+.score-circle{width:150px;height:150px;border:9px solid #e5f8ee;border-right-color:#069494;border-top-color:#069494;border-radius:50%;margin:25px auto 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-45deg)}
+.score-circle>*{transform:rotate(45deg)}
+.score-circle strong{font-family:Manrope,sans-serif;font-size:42px;line-height:1}
+.score-circle small{font-size:17px;color:#9ca4aa}
+.score-circle span{font-size:11px;color:#8d969e;margin-top:5px}
+.result-stats{margin-top:20px;margin-bottom:20px}
+.approval-line{font-size:11px;font-weight:800;letter-spacing:.4px;border-radius:10px;padding:12px;margin:0 auto 23px;max-width:440px}
+.approval{background:#eaf9f1;color:#069494}
+.rejection{background:#fff2ef;color:#a6282e}
+.site-footer{text-align:center;color:#a3aab1;font-size:10px;margin:22px 0 0;letter-spacing:.3px}
+.site-footer span{font-weight:800;color:#7f8991;letter-spacing:1px}
+@media(max-width:640px){.page-shell{padding:20px 12px}.brand-row{margin-bottom:17px}.top-pill{display:none}.start-card,.quiz-card,.result-card{padding:26px 19px;border-radius:20px}.start-card h2,.result-card h2{font-size:24px}.quiz-card{padding:24px 17px 20px}.question-heading{gap:10px}.question-heading h2{font-size:18px}.choose-label,.options-list,.feedback,.card-footer{margin-left:0}.option{padding:10px;gap:9px}.option-text{font-size:12px}.card-footer{align-items:stretch;flex-direction:column}.submit-button{width:100%}.answered-note{margin-top:12px}.stats-grid{gap:7px}.stats-grid div{padding:12px 4px}.stats-grid strong{font-size:20px}}
